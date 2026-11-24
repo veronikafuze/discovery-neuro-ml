@@ -8,6 +8,7 @@ STEPS = [
     "3_generate_hypotheses.py",
     "4_register_used.py",
     "quality_gate.py",
+    "5_visual_report.py",
 ]
 
 for step in STEPS:
@@ -17,4 +18,4 @@ for step in STEPS:
         print(f"\n[run_all] STOPPED at {step}, exit code {r.returncode}", flush=True)
         sys.exit(r.returncode)
 
-print("\n[run_all] ALL DONE — see output/hypotheses_report.md", flush=True)
+print("\n[run_all] ALL DONE — see output/hypotheses_report.md and output/visual_report.md", flush=True)
