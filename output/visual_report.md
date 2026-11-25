@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-25 06:56
+Generated: 2026-11-25 20:07
 
 ## Run summary
 
 - Hypotheses: **15**
 - Passed the quality gate (>=3): **15/15**
-- Average total score: **3.73**
-- Leader: **Decoding spatial and semantic information from large-scale visual cortical activity for natural-movie reconstruction** -> **World Models as Native Latent Action Models** (**4.62**)
+- Average total score: **3.92**
+- Leader: **Lightweight Deep Learning Framework for Astrocyte-Centric 3D Reconstruction across Normal and Stress-associated Ultrastructural States** -> **$ε$-Seg++: Ensembling Across Hierarchy and Training Time for Label-Efficient EM Segmentation** (**4.45**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-25 06:56
 
 ## Top-5 hypotheses
 
-1. **Decoding spatial and semantic information from large-scale visual cortical activity for natural-movie reconstruction** ([paper A](http://arxiv.org/abs/2611.08887v1)) -> **World Models as Native Latent Action Models** ([paper B](http://arxiv.org/abs/2611.30898v1)) - total **4.62**, similarity **0.555**
-2. **Serial Dependence Emerges from Optimizing Vision for Noise Robustness** ([paper A](http://arxiv.org/abs/2611.26949v1)) -> **STMemoLLM: A Spatial-Temporal Memory-Augmented LLM for Robust Traffic Forecasting** ([paper B](http://arxiv.org/abs/2611.30148v1)) - total **4.12**, similarity **0.573**
-3. **PINR-ESI: Physics-Informed Self-Supervised Implicit Neural Representation Framework for EEG Extended-Source Imaging** ([paper A](http://arxiv.org/abs/2611.06700v3)) -> **EEG Decoding in Context: A Framework for Tuning-Free EEG Foundation Models** ([paper B](http://arxiv.org/abs/2611.31171v1)) - total **3.93**, similarity **0.577**
-4. **Expression of White and Gray Matter Autism Functional Network Connectivity Signatures in Infancy** ([paper A](http://arxiv.org/abs/2610.40839v1)) -> **PsyDrift: Healthy-Reference Latent Diffusion for Anomaly Scoring in Autism Spectrum Disorder** ([paper B](http://arxiv.org/abs/2611.30050v1)) - total **3.85**, similarity **0.612**
-5. **Neural Circuit Architectural Priors for Rat Locomotion** ([paper A](http://arxiv.org/abs/2611.23364v1)) -> **NeuroMotion: Aligning EEG to Discrete Motion Primitives for Continuous Motion Decoding** ([paper B](http://arxiv.org/abs/2611.30817v1)) - total **3.85**, similarity **0.564**
+1. **Lightweight Deep Learning Framework for Astrocyte-Centric 3D Reconstruction across Normal and Stress-associated Ultrastructural States** ([paper A](http://arxiv.org/abs/2611.13581v1)) -> **$ε$-Seg++: Ensembling Across Hierarchy and Training Time for Label-Efficient EM Segmentation** ([paper B](http://arxiv.org/abs/2611.32290v1)) - total **4.45**, similarity **0.599**
+2. **MAS-BIT: A Multi-Agent System for End-to-End BraIn-to-Text Decoding** ([paper A](http://arxiv.org/abs/2611.29457v1)) -> **Calibrated Reading of Latent Reasoning and Communication** ([paper B](http://arxiv.org/abs/2611.32143v1)) - total **4.23**, similarity **0.585**
+3. **TrajLift: Lifting Memory Recall Trajectories with Latency-Modulated Heat Diffusion** ([paper A](http://arxiv.org/abs/2611.12197v1)) -> **Latent Class Mixed Model Variational Autoencoders for Scalable Phenotyping of Health Trajectories** ([paper B](http://arxiv.org/abs/2611.32391v1)) - total **4.23**, similarity **0.528**
+4. **Pixels over Symbols: Sensory Realism Improves Behavioral Alignment in Models of Cognition** ([paper A](http://arxiv.org/abs/2611.10565v1)) -> **Relational Bottleneck Models** ([paper B](http://arxiv.org/abs/2611.32227v1)) - total **4.10**, similarity **0.544**
+5. **Midsagittal Corpus Callosum Parameterization: A Framework for Spatially Detailed Diffusion MR Imaging Analysis** ([paper A](http://arxiv.org/abs/2611.19066v1)) -> **Interpretable Orthogonal Latent Diffusion with Scale-Selective Uncertainty for Medical Image Super-Resolution** ([paper B](http://arxiv.org/abs/2611.32135v1)) - total **4.05**, similarity **0.569**
