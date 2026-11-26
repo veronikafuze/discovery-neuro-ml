@@ -33,7 +33,7 @@ POLZA_MODEL = "meta-llama/llama-3.1-8b-instruct"
 ZVENO_API_KEY = "paste your key here"
 ZVENO_MODEL = "nvidia/nemotron-3.5-lightning:free"
 
-SIM_MIN_BAND = 0.45      # нижняя граница зоны отбора пар
+SIM_MIN_BAND = 0.40      # нижняя граница зоны отбора пар
 SIM_MAX_BAND = 0.63      # верхняя граница: выше — почти одна область
 MAX_USES_PER_PAPER = 2   # одна статья не более чем в двух парах за прогон
 
