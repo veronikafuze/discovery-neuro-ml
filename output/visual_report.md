@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-25 20:07
+Generated: 2026-11-26 19:15
 
 ## Run summary
 
 - Hypotheses: **15**
 - Passed the quality gate (>=3): **15/15**
-- Average total score: **3.92**
-- Leader: **Lightweight Deep Learning Framework for Astrocyte-Centric 3D Reconstruction across Normal and Stress-associated Ultrastructural States** -> **$ε$-Seg++: Ensembling Across Hierarchy and Training Time for Label-Efficient EM Segmentation** (**4.45**)
+- Average total score: **3.69**
+- Leader: **Old Matches, New Frames: Schedule-Gated Stereo Memory from Human Vision to Machine Matching** -> **Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation** (**4.03**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-25 20:07
 
 ## Top-5 hypotheses
 
-1. **Lightweight Deep Learning Framework for Astrocyte-Centric 3D Reconstruction across Normal and Stress-associated Ultrastructural States** ([paper A](http://arxiv.org/abs/2611.13581v1)) -> **$ε$-Seg++: Ensembling Across Hierarchy and Training Time for Label-Efficient EM Segmentation** ([paper B](http://arxiv.org/abs/2611.32290v1)) - total **4.45**, similarity **0.599**
-2. **MAS-BIT: A Multi-Agent System for End-to-End BraIn-to-Text Decoding** ([paper A](http://arxiv.org/abs/2611.29457v1)) -> **Calibrated Reading of Latent Reasoning and Communication** ([paper B](http://arxiv.org/abs/2611.32143v1)) - total **4.23**, similarity **0.585**
-3. **TrajLift: Lifting Memory Recall Trajectories with Latency-Modulated Heat Diffusion** ([paper A](http://arxiv.org/abs/2611.12197v1)) -> **Latent Class Mixed Model Variational Autoencoders for Scalable Phenotyping of Health Trajectories** ([paper B](http://arxiv.org/abs/2611.32391v1)) - total **4.23**, similarity **0.528**
-4. **Pixels over Symbols: Sensory Realism Improves Behavioral Alignment in Models of Cognition** ([paper A](http://arxiv.org/abs/2611.10565v1)) -> **Relational Bottleneck Models** ([paper B](http://arxiv.org/abs/2611.32227v1)) - total **4.10**, similarity **0.544**
-5. **Midsagittal Corpus Callosum Parameterization: A Framework for Spatially Detailed Diffusion MR Imaging Analysis** ([paper A](http://arxiv.org/abs/2611.19066v1)) -> **Interpretable Orthogonal Latent Diffusion with Scale-Selective Uncertainty for Medical Image Super-Resolution** ([paper B](http://arxiv.org/abs/2611.32135v1)) - total **4.05**, similarity **0.569**
+1. **Old Matches, New Frames: Schedule-Gated Stereo Memory from Human Vision to Machine Matching** ([paper A](http://arxiv.org/abs/2611.24848v2)) -> **Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation** ([paper B](http://arxiv.org/abs/2611.34393v1)) - total **4.03**, similarity **0.517**
+2. **Alignment De-Identifies Without Aligning: A Congruence-Invariant Relational Gap in Cross-Subject Neural Representations** ([paper A](http://arxiv.org/abs/2611.15204v1)) -> **Decision-Aligned Value Learning for Selective Adoption of EEG Fusion in Human-Robot Collaboration** ([paper B](http://arxiv.org/abs/2611.34451v1)) - total **4.03**, similarity **0.489**
+3. **The Self-Assembling Brain: Emergent Routing and Its Open Challenges** ([paper A](http://arxiv.org/abs/2611.31629v1)) -> **Transferring Architecture as an Optimization Prior** ([paper B](http://arxiv.org/abs/2611.34816v1)) - total **4.00**, similarity **0.573**
+4. **Fly Whiskers Meet LiDAR: Robust Navigation under Sensor Failure** ([paper A](http://arxiv.org/abs/2611.03897v2)) -> **LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training** ([paper B](http://arxiv.org/abs/2611.34724v1)) - total **3.92**, similarity **0.531**
+5. **Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series** ([paper A](http://arxiv.org/abs/2611.26856v1)) -> **MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC** ([paper B](http://arxiv.org/abs/2611.34122v1)) - total **3.83**, similarity **0.465**

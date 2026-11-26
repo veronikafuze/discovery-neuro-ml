@@ -1,5 +1,7 @@
 import subprocess
 import sys
+import os
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 STEPS = [
     "1_fetch_papers.py",
