@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-27 04:19
+Generated: 2026-11-27 20:17
 
 ## Run summary
 
-- Hypotheses: **15**
-- Passed the quality gate (>=3): **15/15**
-- Average total score: **3.99**
-- Leader: **Open-fMIND: A Large-Scale Open-Access fMRI Corpus for Pretraining Brain Foundation Models** -> **Comparative Study of Deep Learning Architectures for Brain Tumour Classification** (**4.55**)
+- Hypotheses: **10**
+- Passed the quality gate (>=3): **10/10**
+- Average total score: **3.91**
+- Leader: **Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia** -> **ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood** (**4.17**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-27 04:19
 
 ## Top-5 hypotheses
 
-1. **Open-fMIND: A Large-Scale Open-Access fMRI Corpus for Pretraining Brain Foundation Models** ([paper A](http://arxiv.org/abs/2611.21215v1)) -> **Comparative Study of Deep Learning Architectures for Brain Tumour Classification** ([paper B](http://arxiv.org/abs/2611.34781v1)) - total **4.55**, similarity **0.463**
-2. **How the material world of the brain, as a complex system governed by intermittent dynamics, gives rise to the supposedly "immaterial" world of mental processes such as thought** ([paper A](http://arxiv.org/abs/2611.23486v1)) -> **LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search** ([paper B](http://arxiv.org/abs/2611.34634v1)) - total **4.53**, similarity **0.420**
-3. **Causal Event Networks: Entangled Tensor Graphs, Connectome Quotient Topology, and Subjective Experience as Geometric Dual** ([paper A](http://arxiv.org/abs/2611.26646v1)) -> **Robust Recourse under Causal Graph Ambiguity** ([paper B](http://arxiv.org/abs/2611.34723v1)) - total **4.42**, similarity **0.454**
-4. **From Connection Loss to Collision: Closed-Loop Fault Assessment of a Fly-Connectome SNN** ([paper A](http://arxiv.org/abs/2611.06940v1)) -> **When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models** ([paper B](http://arxiv.org/abs/2611.34767v1)) - total **4.30**, similarity **0.417**
-5. **Decoupling the clocks of learning and computing in spiking neural networks** ([paper A](http://arxiv.org/abs/2611.34381v1)) -> **Mixture-of-Loops Transformer** ([paper B](http://arxiv.org/abs/2611.34923v1)) - total **4.15**, similarity **0.442**
+1. **Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia** ([paper A](http://arxiv.org/abs/2611.34169v1)) -> **ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood** ([paper B](http://arxiv.org/abs/2611.34581v1)) - total **4.17**, similarity **0.376**
+2. **Qualiaphobic artificial neural networks (and why to build them)** ([paper A](http://arxiv.org/abs/2611.12809v1)) -> **EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning** ([paper B](http://arxiv.org/abs/2611.34248v1)) - total **4.10**, similarity **0.365**
+3. **Hyperbolic embedding of higher-order simplicial networks** ([paper A](http://arxiv.org/abs/2610.41684v1)) -> **CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport** ([paper B](http://arxiv.org/abs/2611.34012v1)) - total **4.05**, similarity **0.410**
+4. **Reversible Dynamics, Asymmetric Actions: Parking as a Trajectory-Level Affordance** ([paper A](http://arxiv.org/abs/2611.07965v1)) -> **Inverse Reinforcement Learning with State-Dependent Foresight for Human Decision-Making** ([paper B](http://arxiv.org/abs/2611.34351v1)) - total **4.03**, similarity **0.403**
+5. **Why do continual physical learners need sleep?** ([paper A](http://arxiv.org/abs/2611.22070v1)) -> **The Reference Matters: Displacement Probing for Weight-Space Learning** ([paper B](http://arxiv.org/abs/2611.33998v1)) - total **3.88**, similarity **0.406**
