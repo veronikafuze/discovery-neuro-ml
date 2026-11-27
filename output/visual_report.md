@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-26 19:15
+Generated: 2026-11-27 04:19
 
 ## Run summary
 
 - Hypotheses: **15**
 - Passed the quality gate (>=3): **15/15**
-- Average total score: **3.69**
-- Leader: **Old Matches, New Frames: Schedule-Gated Stereo Memory from Human Vision to Machine Matching** -> **Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation** (**4.03**)
+- Average total score: **3.99**
+- Leader: **Open-fMIND: A Large-Scale Open-Access fMRI Corpus for Pretraining Brain Foundation Models** -> **Comparative Study of Deep Learning Architectures for Brain Tumour Classification** (**4.55**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-26 19:15
 
 ## Top-5 hypotheses
 
-1. **Old Matches, New Frames: Schedule-Gated Stereo Memory from Human Vision to Machine Matching** ([paper A](http://arxiv.org/abs/2611.24848v2)) -> **Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation** ([paper B](http://arxiv.org/abs/2611.34393v1)) - total **4.03**, similarity **0.517**
-2. **Alignment De-Identifies Without Aligning: A Congruence-Invariant Relational Gap in Cross-Subject Neural Representations** ([paper A](http://arxiv.org/abs/2611.15204v1)) -> **Decision-Aligned Value Learning for Selective Adoption of EEG Fusion in Human-Robot Collaboration** ([paper B](http://arxiv.org/abs/2611.34451v1)) - total **4.03**, similarity **0.489**
-3. **The Self-Assembling Brain: Emergent Routing and Its Open Challenges** ([paper A](http://arxiv.org/abs/2611.31629v1)) -> **Transferring Architecture as an Optimization Prior** ([paper B](http://arxiv.org/abs/2611.34816v1)) - total **4.00**, similarity **0.573**
-4. **Fly Whiskers Meet LiDAR: Robust Navigation under Sensor Failure** ([paper A](http://arxiv.org/abs/2611.03897v2)) -> **LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training** ([paper B](http://arxiv.org/abs/2611.34724v1)) - total **3.92**, similarity **0.531**
-5. **Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series** ([paper A](http://arxiv.org/abs/2611.26856v1)) -> **MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC** ([paper B](http://arxiv.org/abs/2611.34122v1)) - total **3.83**, similarity **0.465**
+1. **Open-fMIND: A Large-Scale Open-Access fMRI Corpus for Pretraining Brain Foundation Models** ([paper A](http://arxiv.org/abs/2611.21215v1)) -> **Comparative Study of Deep Learning Architectures for Brain Tumour Classification** ([paper B](http://arxiv.org/abs/2611.34781v1)) - total **4.55**, similarity **0.463**
+2. **How the material world of the brain, as a complex system governed by intermittent dynamics, gives rise to the supposedly "immaterial" world of mental processes such as thought** ([paper A](http://arxiv.org/abs/2611.23486v1)) -> **LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search** ([paper B](http://arxiv.org/abs/2611.34634v1)) - total **4.53**, similarity **0.420**
+3. **Causal Event Networks: Entangled Tensor Graphs, Connectome Quotient Topology, and Subjective Experience as Geometric Dual** ([paper A](http://arxiv.org/abs/2611.26646v1)) -> **Robust Recourse under Causal Graph Ambiguity** ([paper B](http://arxiv.org/abs/2611.34723v1)) - total **4.42**, similarity **0.454**
+4. **From Connection Loss to Collision: Closed-Loop Fault Assessment of a Fly-Connectome SNN** ([paper A](http://arxiv.org/abs/2611.06940v1)) -> **When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models** ([paper B](http://arxiv.org/abs/2611.34767v1)) - total **4.30**, similarity **0.417**
+5. **Decoupling the clocks of learning and computing in spiking neural networks** ([paper A](http://arxiv.org/abs/2611.34381v1)) -> **Mixture-of-Loops Transformer** ([paper B](http://arxiv.org/abs/2611.34923v1)) - total **4.15**, similarity **0.442**
