@@ -130,6 +130,7 @@ if __name__ == "__main__":
 
     # сортируем по итоговой оценке — лучшие сверху
     out_df = pd.DataFrame(results)
+    if len(out_df) > 0:
     out_df = out_df.sort_values("quality_total", ascending=False)
     out_df.to_csv("output/hypotheses.csv", index=False)
 
