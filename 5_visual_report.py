@@ -7,6 +7,10 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import os, sys
+if not os.path.exists("output/hypotheses.csv") or os.path.getsize("output/hypotheses.csv") < 50:
+    print("No hypotheses for report - skipping step 5")
+    sys.exit(0)
 
 VERSION = "5_visual_report v4 (label-safe)"
 OUT_DIR = "output"
