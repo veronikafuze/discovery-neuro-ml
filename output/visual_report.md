@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-27 20:17
+Generated: 2026-11-30 19:18
 
 ## Run summary
 
-- Hypotheses: **10**
-- Passed the quality gate (>=3): **10/10**
-- Average total score: **3.91**
-- Leader: **Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia** -> **ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood** (**4.17**)
+- Hypotheses: **15**
+- Passed the quality gate (>=3): **15/15**
+- Average total score: **3.88**
+- Leader: **Bearing, heading and the perceptual geometry of collective motion** -> **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** (**4.55**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-27 20:17
 
 ## Top-5 hypotheses
 
-1. **Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia** ([paper A](http://arxiv.org/abs/2611.34169v1)) -> **ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood** ([paper B](http://arxiv.org/abs/2611.34581v1)) - total **4.17**, similarity **0.376**
-2. **Qualiaphobic artificial neural networks (and why to build them)** ([paper A](http://arxiv.org/abs/2611.12809v1)) -> **EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning** ([paper B](http://arxiv.org/abs/2611.34248v1)) - total **4.10**, similarity **0.365**
-3. **Hyperbolic embedding of higher-order simplicial networks** ([paper A](http://arxiv.org/abs/2610.41684v1)) -> **CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport** ([paper B](http://arxiv.org/abs/2611.34012v1)) - total **4.05**, similarity **0.410**
-4. **Reversible Dynamics, Asymmetric Actions: Parking as a Trajectory-Level Affordance** ([paper A](http://arxiv.org/abs/2611.07965v1)) -> **Inverse Reinforcement Learning with State-Dependent Foresight for Human Decision-Making** ([paper B](http://arxiv.org/abs/2611.34351v1)) - total **4.03**, similarity **0.403**
-5. **Why do continual physical learners need sleep?** ([paper A](http://arxiv.org/abs/2611.22070v1)) -> **The Reference Matters: Displacement Probing for Weight-Space Learning** ([paper B](http://arxiv.org/abs/2611.33998v1)) - total **3.88**, similarity **0.406**
+1. **Bearing, heading and the perceptual geometry of collective motion** ([paper A](http://arxiv.org/abs/2611.07214v1)) -> **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** ([paper B](http://arxiv.org/abs/2611.36849v1)) - total **4.55**, similarity **0.445**
+2. **Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex** ([paper A](http://arxiv.org/abs/2611.36740v1)) -> **Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics** ([paper B](http://arxiv.org/abs/2611.36759v1)) - total **4.23**, similarity **0.572**
+3. **Mind-wandering preserves word-level coupling while disrupting comprehension** ([paper A](http://arxiv.org/abs/2611.14814v1)) -> **Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B** ([paper B](http://arxiv.org/abs/2611.37273v1)) - total **4.20**, similarity **0.457**
+4. **Does the Workspace Do the Work? A Causal Protocol for Verifying Global-Workspace Computation in a Language Model** ([paper A](http://arxiv.org/abs/2611.26018v1)) -> **Object-Flow Machine Learning: Operation-Level Surrogate Modeling for Self-Driving Laboratories** ([paper B](http://arxiv.org/abs/2611.36987v1)) - total **4.05**, similarity **0.477**
+5. **Mean-field theory of neural networks: from spikes to firing rates** ([paper A](http://arxiv.org/abs/2611.17512v1)) -> **What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?** ([paper B](http://arxiv.org/abs/2611.37938v1)) - total **4.03**, similarity **0.471**
