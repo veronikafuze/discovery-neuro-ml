@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-11-30 19:18
+Generated: 2026-12-01 19:00
 
 ## Run summary
 
 - Hypotheses: **15**
 - Passed the quality gate (>=3): **15/15**
-- Average total score: **3.88**
-- Leader: **Bearing, heading and the perceptual geometry of collective motion** -> **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** (**4.55**)
+- Average total score: **4.04**
+- Leader: **Higher-order plasticity: from information to function** -> **ESPRESSO: Probabilistic Edge Strength under Triadic Pressure** (**4.92**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-11-30 19:18
 
 ## Top-5 hypotheses
 
-1. **Bearing, heading and the perceptual geometry of collective motion** ([paper A](http://arxiv.org/abs/2611.07214v1)) -> **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** ([paper B](http://arxiv.org/abs/2611.36849v1)) - total **4.55**, similarity **0.445**
-2. **Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex** ([paper A](http://arxiv.org/abs/2611.36740v1)) -> **Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics** ([paper B](http://arxiv.org/abs/2611.36759v1)) - total **4.23**, similarity **0.572**
-3. **Mind-wandering preserves word-level coupling while disrupting comprehension** ([paper A](http://arxiv.org/abs/2611.14814v1)) -> **Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B** ([paper B](http://arxiv.org/abs/2611.37273v1)) - total **4.20**, similarity **0.457**
-4. **Does the Workspace Do the Work? A Causal Protocol for Verifying Global-Workspace Computation in a Language Model** ([paper A](http://arxiv.org/abs/2611.26018v1)) -> **Object-Flow Machine Learning: Operation-Level Surrogate Modeling for Self-Driving Laboratories** ([paper B](http://arxiv.org/abs/2611.36987v1)) - total **4.05**, similarity **0.477**
-5. **Mean-field theory of neural networks: from spikes to firing rates** ([paper A](http://arxiv.org/abs/2611.17512v1)) -> **What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?** ([paper B](http://arxiv.org/abs/2611.37938v1)) - total **4.03**, similarity **0.471**
+1. **Higher-order plasticity: from information to function** ([paper A](http://arxiv.org/abs/2611.36098v1)) -> **ESPRESSO: Probabilistic Edge Strength under Triadic Pressure** ([paper B](http://arxiv.org/abs/2611.40916v1)) - total **4.92**, similarity **0.446**
+2. **Anchoring Motion, Refining Trajectories: Generalizable Continuous Neural Decoding** ([paper A](http://arxiv.org/abs/2611.21335v1)) -> **CORA: Cognitive Representations for Recurrent Episodic Memory in Reinforcement Learning** ([paper B](http://arxiv.org/abs/2611.40967v1)) - total **4.62**, similarity **0.497**
+3. **Global Response Normalization in CTNet for Cross-Session Motor Imagery EEG** ([paper A](http://arxiv.org/abs/2611.39636v1)) -> **Can We Tell What GRPO Post-Training Added? A Cross-Scorer Study Across Math and Code** ([paper B](http://arxiv.org/abs/2611.41522v1)) - total **4.35**, similarity **0.462**
+4. **Surface Cues Over Structure: Probing LLM Behavior on Brain Connectivity Graphs** ([paper A](http://arxiv.org/abs/2611.26913v1)) -> **Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms** ([paper B](http://arxiv.org/abs/2611.41054v1)) - total **4.10**, similarity **0.442**
+5. **Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity** ([paper A](http://arxiv.org/abs/2611.38540v1)) -> **Scaling Mixture-of-Experts Image Generators with Better Representations** ([paper B](http://arxiv.org/abs/2611.41781v1)) - total **4.08**, similarity **0.546**
