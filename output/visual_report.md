@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-12-05 21:24
+Generated: 2026-12-07 16:16
 
 ## Run summary
 
-- Hypotheses: **15**
-- Passed the quality gate (>=3): **15/15**
-- Average total score: **3.84**
-- Leader: **Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling** -> **TRACE: Continual Learning for Pretrained ECG Foundation Models** (**4.23**)
+- Hypotheses: **13**
+- Passed the quality gate (>=3): **13/13**
+- Average total score: **3.90**
+- Leader: **The Four-Step Action Loop with Feedback: A teachable perception-action framework for everyday self-regulation** -> **CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition** (**4.33**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-12-05 21:24
 
 ## Top-5 hypotheses
 
-1. **Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling** ([paper A](http://arxiv.org/abs/2612.05334v1)) -> **TRACE: Continual Learning for Pretrained ECG Foundation Models** ([paper B](http://arxiv.org/abs/2612.05106v1)) - total **4.23**, similarity **0.471**
-2. **Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding** ([paper A](http://arxiv.org/abs/2612.05765v1)) -> **Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting** ([paper B](http://arxiv.org/abs/2612.05357v1)) - total **4.23**, similarity **0.443**
-3. **Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems** ([paper A](http://arxiv.org/abs/2612.06262v1)) -> **Emergent Symbols or Reasoning Shortcuts?** ([paper B](http://arxiv.org/abs/2612.06114v1)) - total **4.12**, similarity **0.387**
-4. **A dynamical systems theory of reward-modulated learning in linear recurrent networks** ([paper A](http://arxiv.org/abs/2612.06281v1)) -> **Laplacian Flows for Policy Learning** ([paper B](http://arxiv.org/abs/2612.06006v1)) - total **4.10**, similarity **0.460**
-5. **Speed-driven plasticity tunes chaotic fluctuations: dynamical mean-field theory and generalized Schrödinger equation** ([paper A](http://arxiv.org/abs/2611.35812v1)) -> **Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting** ([paper B](http://arxiv.org/abs/2612.05357v1)) - total **4.00**, similarity **0.405**
+1. **The Four-Step Action Loop with Feedback: A teachable perception-action framework for everyday self-regulation** ([paper A](http://arxiv.org/abs/2611.27795v1)) -> **CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition** ([paper B](http://arxiv.org/abs/2612.06841v1)) - total **4.33**, similarity **0.407**
+2. **Hierarchical Control of Antiphase Synchronization in Biomorphic Spiking Neural Architectures for Locomotor Control** ([paper A](http://arxiv.org/abs/2611.22639v3)) -> **Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost** ([paper B](http://arxiv.org/abs/2612.07610v1)) - total **4.30**, similarity **0.369**
+3. **Neuromodulation Through Intrinsic Noise** ([paper A](http://arxiv.org/abs/2611.13780v1)) -> **From residual long short-term memory networks to continuous-time dynamics with memory** ([paper B](http://arxiv.org/abs/2612.07321v1)) - total **4.20**, similarity **0.382**
+4. **Network topology imposes spectral constraints on collective nonequilibrium responses** ([paper A](http://arxiv.org/abs/2611.32130v1)) -> **Lattice $φ^4$ theory from neural networks** ([paper B](http://arxiv.org/abs/2612.07855v1)) - total **4.12**, similarity **0.382**
+5. **Optogenetic Modulation Fraction: A Robust Opsin-Presence Effect and an Unresolved Cell-Type Question, by Censoring-Aware Survival Analysis of Public Neuropixels Data** ([paper A](http://arxiv.org/abs/2611.15606v1)) -> **Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models** ([paper B](http://arxiv.org/abs/2612.07314v1)) - total **4.03**, similarity **0.426**
