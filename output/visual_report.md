@@ -1,13 +1,13 @@
 # Discovery Engine - Visual Report
 
-Generated: 2026-12-07 16:16
+Generated: 2026-12-09 19:04
 
 ## Run summary
 
-- Hypotheses: **13**
-- Passed the quality gate (>=3): **13/13**
-- Average total score: **3.90**
-- Leader: **The Four-Step Action Loop with Feedback: A teachable perception-action framework for everyday self-regulation** -> **CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition** (**4.33**)
+- Hypotheses: **15**
+- Passed the quality gate (>=3): **15/15**
+- Average total score: **4.02**
+- Leader: **Unsupervised Discovery of Individual Differences with Neural Networks** -> **DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection** (**5.00**)
 
 ## Figures
 
@@ -19,8 +19,8 @@ Generated: 2026-12-07 16:16
 
 ## Top-5 hypotheses
 
-1. **The Four-Step Action Loop with Feedback: A teachable perception-action framework for everyday self-regulation** ([paper A](http://arxiv.org/abs/2611.27795v1)) -> **CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition** ([paper B](http://arxiv.org/abs/2612.06841v1)) - total **4.33**, similarity **0.407**
-2. **Hierarchical Control of Antiphase Synchronization in Biomorphic Spiking Neural Architectures for Locomotor Control** ([paper A](http://arxiv.org/abs/2611.22639v3)) -> **Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost** ([paper B](http://arxiv.org/abs/2612.07610v1)) - total **4.30**, similarity **0.369**
-3. **Neuromodulation Through Intrinsic Noise** ([paper A](http://arxiv.org/abs/2611.13780v1)) -> **From residual long short-term memory networks to continuous-time dynamics with memory** ([paper B](http://arxiv.org/abs/2612.07321v1)) - total **4.20**, similarity **0.382**
-4. **Network topology imposes spectral constraints on collective nonequilibrium responses** ([paper A](http://arxiv.org/abs/2611.32130v1)) -> **Lattice $φ^4$ theory from neural networks** ([paper B](http://arxiv.org/abs/2612.07855v1)) - total **4.12**, similarity **0.382**
-5. **Optogenetic Modulation Fraction: A Robust Opsin-Presence Effect and an Unresolved Cell-Type Question, by Censoring-Aware Survival Analysis of Public Neuropixels Data** ([paper A](http://arxiv.org/abs/2611.15606v1)) -> **Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models** ([paper B](http://arxiv.org/abs/2612.07314v1)) - total **4.03**, similarity **0.426**
+1. **Unsupervised Discovery of Individual Differences with Neural Networks** ([paper A](http://arxiv.org/abs/2612.08260v1)) -> **DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection** ([paper B](http://arxiv.org/abs/2612.12477v1)) - total **5.00**, similarity **0.547**
+2. **Connectome-guided qubit layout for a quantum generative model of brain activity** ([paper A](http://arxiv.org/abs/2612.13528v1)) -> **Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation** ([paper B](http://arxiv.org/abs/2612.13434v1)) - total **4.45**, similarity **0.451**
+3. **Categorical Semantics of Ingressing Patterns** ([paper A](http://arxiv.org/abs/2612.11091v1)) -> **Depth Is Not Enough: Compositional Generalization in Looped Transformers** ([paper B](http://arxiv.org/abs/2612.12889v1)) - total **4.33**, similarity **0.393**
+4. **A Group-Theoretic Perspective on Neural Path Integration** ([paper A](http://arxiv.org/abs/2612.09372v1)) -> **Advances in Neural Optimal Transport** ([paper B](http://arxiv.org/abs/2612.12713v1)) - total **4.30**, similarity **0.445**
+5. **NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning** ([paper A](http://arxiv.org/abs/2612.10634v1)) -> **Quantifying Neurophysiological Interpretations of Decoding Models for EEG-Based Brain-Computer Interfaces** ([paper B](http://arxiv.org/abs/2612.12559v1)) - total **4.25**, similarity **0.622**
