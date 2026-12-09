@@ -1,7 +1,8 @@
 import pandas as pd
 import requests
 import os
-from config import NUM_HYPOTHESES, OLLAMA_URL, OLLAMA_MODEL
+from config import (NUM_HYPOTHESES, OLLAMA_URL, OLLAMA_MODEL,
+                    GENERATOR_TEMPERATURE, TEMP_RETRY_DELTA)
 from quality_gate import evaluate
 
 os.makedirs("output", exist_ok=True)
@@ -79,7 +80,9 @@ if __name__ == "__main__":
         best = None  # (total, hypothesis, verdict)
 
         # --- до 3 попыток генерации с разной температурой ---
-        for attempt, temp in enumerate([0.7, 0.9], start=1):
+        for attempt, temp in enumerate(
+                [GENERATOR_TEMPERATURE, GENERATOR_TEMPERATURE + TEMP_RETRY_DELTA],
+                start=1):
             print(f"  ⏳ Attempt {attempt}/2 (temperature={temp})...")
             answer = call_ollama(prompt, temperature=temp)
 

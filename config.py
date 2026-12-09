@@ -37,3 +37,9 @@ SIM_MIN_BAND = 0.40      # нижняя граница зоны отбора п�
 SIM_MAX_BAND = 0.63      # верхняя граница: выше — почти одна область
 MAX_USES_PER_PAPER = 2   # одна статья не более чем в двух парах за прогон
 
+# === Week 02 knob: generator temperature ===
+# Base temperature for hypothesis generation.
+# The retry attempt uses T + TEMP_RETRY_DELTA (reproduces Week 01 at T=0.7:
+# attempts were [0.7, 0.9] with best-kept selection).
+GENERATOR_TEMPERATURE = 0.7
+TEMP_RETRY_DELTA = 0.2
